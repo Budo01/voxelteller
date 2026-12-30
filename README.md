@@ -6,7 +6,7 @@ An open-source AI micro-storytelling and short-form video generation pipeline po
 VoxelTeller helps creators turn single-sentence story themes into paced scripts and 9:16 vertical Minecraft-style animated videos with native sound—without requiring manual 3D animation skills.
 
 ## Live Proof of Concept
-Watch early generated 8-second stories on YouTube Shorts: [@main_source24](https://youtube.com)
+Watch early generated 8-second stories on YouTube Shorts: [@main_source24](https://youtube.com/shorts/tUZHm0iDwU0?si=APQ_MX95dSKvzenC)
 
 ## Current Pipeline
 1. **Trigger & Credit Check:** Claude queries the OpenArt MCP server to inspect available credits and select an audio-capable model (such as `vivix-w1`).
