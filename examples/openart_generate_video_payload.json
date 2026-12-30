@@ -1,0 +1,26 @@
+{
+  "request": {
+    "model": "vivix-w1",
+    "mode": "text2video",
+    "params": {
+      "prompt": "Vertical 3D animated story short in a bright blocky toy-block game style, with original characters and no logos. A cheerful small town with pastel houses, pine trees and a sunny blue sky. 0-3s: townspeople with blocky bodies and simple faces walk down the street, and each person's long dark shadow moves ahead of them, acting out actions before they do them. 3-6s: the hero, a blocky teenager with curly black hair, a yellow hoodie and green trousers, stops and looks down at the sunlit pavement beneath their feet: there is no shadow at all. 6-8s: fast push-in on the hero's shocked face, eyes wide, as townspeople turn to stare. Narration in a clear, dramatic young storyteller voice, in English: \"In this town, everyone's shadow arrives one day early. This morning, mine didn't show up.\" Light mysterious music and a deep bass hit at the end. No on-screen text, no captions.",
+      "duration": 8,
+      "aspectRatio": "9:16",
+      "resolution": "720p",
+      "videoCount": 1
+    }
+  },
+  "response": {
+    "status": "PENDING",
+    "historyId": "Exhfe2ESa2yy6Zy9oKD5",
+    "projectId": "rJs6VwRnMccnRm5y1NuL",
+    "projectName": "Personal Project",
+    "folderId": null,
+    "prompt": "Vertical 3D animated story short in a bright blocky toy-block game style, with original characters and no logos. A cheerful small town with pastel houses, pine trees and a sunny blue sky. 0-3s: townspeople with blocky bodies and simple faces walk down the street, and each person's long dark shadow moves ahead of them, acting out actions before they do them. 3-6s: the hero, a blocky teenager with curly black hair, a yellow hoodie and green trousers, stops and looks down at the sunlit pavement beneath their feet: there is no shadow at all. 6-8s: fast push-in on the hero's shocked face, eyes wide, as townspeople turn to stare. Narration in a clear, dramatic young storyteller voice, in English: \"In this town, everyone's shadow arrives one day early. This morning, mine didn't show up.\" Light mysterious music and a deep bass hit at the end. No on-screen text, no captions.",
+    "modelDisplayName": "Vivix W1",
+    "resourceCount": 1,
+    "aspectRatio": "9:16",
+    "resolution": "720p",
+    "pollAfterSeconds": 10
+  }
+}
