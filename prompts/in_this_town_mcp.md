@@ -16,4 +16,4 @@ When given the trigger prompt, Claude executes the following sequence via OpenAr
 ## 3. Example Output (Published Proof of Concept)
 - **Script:** *"In this town, everyone's shadow arrives one day early. This morning, mine didn't show up."*
 - **Specs:** 8 seconds | 9:16 vertical | 720p | Native sound via Vivix W1
-- **Live Result:** [YouTube Shorts (@main_source24)](https://youtube.com) — 350+ views on initial upload.
+- **Live Result:** [YouTube Shorts (@main_source24)](https://youtube.com/shorts/tUZHm0iDwU0?si=APQ_MX95dSKvzenC) — 350+ views on initial upload.
